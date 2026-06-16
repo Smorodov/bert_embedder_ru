@@ -1,0 +1,37 @@
+Build started at 01.06.2026 12:08:46,15 
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: AMD64
+-- GGML_SYSTEM_ARCH: x86
+-- Including CPU backend
+-- x86 detected
+-- Adding CPU backend variant ggml-cpu: -march=native 
+-- ggml version: 0.13.1
+-- ggml commit:  1e33fed3
+-- Build configured. Available targets:
+--   test_load                 - test model loading
+--   test_sentence_embeddings  - sentence embeddings & cosine similarity
+--   test_token_embeddings     - token-level embeddings for homonyms
+--   test_word_disambiguation  - disambiguate words in different contexts
+--   test_russian              - comprehensive Russian language tests
+--   bert_demo                 - simple demonstration program
+-- Configuring done (5.5s)
+-- Generating done (0.2s)
+-- Build files have been written to: E:/projects/bert_cpp/build
+[ 23%] Built target ggml-base
+[ 59%] Built target ggml-cpu
+[ 66%] Built target ggml
+[ 69%] Building CXX object CMakeFiles/bert_minimal.dir/src/bert_minimal.cpp.obj
+[ 71%] Linking CXX static library libbert_minimal.a
+[ 71%] Built target bert_minimal
+[ 73%] Linking CXX executable bin\test_load.exe
+[ 76%] Linking CXX executable bin\test_sentence_embeddings.exe
+[ 78%] Linking CXX executable bin\test_word_disambiguation.exe
+[ 80%] Linking CXX executable bin\test_token_embeddings.exe
+[ 83%] Built target test_sentence_embeddings
+[ 85%] Built target test_word_disambiguation
+[ 88%] Built target test_load
+[ 90%] Built target test_token_embeddings
+[ 95%] Linking CXX executable bin\test_russian.exe
+[ 95%] Linking CXX executable bin\bert_demo.exe
+[ 97%] Built target test_russian
+[100%] Built target bert_demo
